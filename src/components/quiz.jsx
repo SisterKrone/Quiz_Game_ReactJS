@@ -4,25 +4,36 @@ import Results from "./results";
 function Quiz() {
     const questionBank = [
         {
-            question: "Whats is the capital of France?",
-            options: ["Berlin", "London", "Paris", "Rome"],
-            answer: "Paris",
+            question: "Which planet is known as the Red Planet?",
+            options: ["Earth", "Mars", "Jupiter", "Saturn"],
+            answer: "Mars",
         },
         {
-            question: "Which language is used for web apps?",
-            options: ["PHP", "Python", "JavaScript", "All"],
-            answer: "All",
+            question: "Who developed the theory of relativity?",
+            options: ["Isaac Newton", "Albert Einstein", "Nikola Tesla", "Galileo Galilei"],
+            answer: "Albert Einstein",
         },
         {
-            question: "Whats does JSX stand for?",
-            options: ["JavaScript XML",
-                "Java Syntax eXtension",
-                "Just a Simple eXample",
-                "None of the above"],
-            answer: "JavaScript XML",
-        }
-
-    ]
+            question: "In which year did the World Wide Web become publicly available?",
+            options: ["1983", "1989", "1991", "1995"],
+            answer: "1991",
+        },
+        {
+            question: "Which ocean is the largest on Earth?",
+            options: ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+            answer: "Pacific Ocean",
+        },
+        {
+            question: "What does HTML stand for?",
+            options: [
+                "HyperText Markup Language",
+                "High Transfer Machine Language",
+                "Hyperlink and Text Mark Language",
+                "Home Tool Markup Language",
+            ],
+            answer: "HyperText Markup Language",
+        },
+    ];
 
     const initialAnswers = [null, null, null];
 

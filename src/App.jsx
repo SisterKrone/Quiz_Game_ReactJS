@@ -1,6 +1,6 @@
 import './index.css'
 import Quiz from './components/quiz'
-import Results from './components/results'
+
 
 
 function App() {
@@ -8,6 +8,9 @@ function App() {
 
   return (
     <>
+      {/* Elementos flutuantes de quiz */}
+      <div className="quiz-symbol">❓</div>
+      <div className="quiz-symbol">❓</div>
       <div className='app-container'>
         <h1>Quiz do Luís</h1>
         <Quiz />

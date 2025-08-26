@@ -3,19 +3,69 @@ body {
   margin: 0;
   padding: 0;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  background: #f0f4f8;
+  background: url(/main.jpg);
   color: #333;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
 }
 
 /* Container styling for the app */
 .app-container {
   max-width: 600px;
   margin: 50px auto;
-  background: #fff;
+  background: rgba(255, 255, 255, 0.5);
+  /* branco com 50% opacidade */
   padding: 30px;
   border-radius: 10px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 2;
 }
+
+
+
+
+/* Interrogações flutuantes */
+.quiz-symbol {
+  position: fixed;
+  font-size: 3rem;
+  color: rgba(22, 150, 255, 0.3);
+  animation: float 6s ease-in-out infinite;
+  z-index: -1;
+}
+
+.quiz-symbol:nth-child(1) {
+  top: 20%;
+  left: 60%;
+  animation-delay: 0s;
+}
+
+.quiz-symbol:nth-child(2) {
+  top: 20%;
+  right: 60%;
+  animation-delay: 2s;
+}
+
+
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-30px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+
+
 
 /* Header styling */
 h1,
@@ -45,7 +95,7 @@ h2 {
 }
 
 .option:hover {
-  background: #d6dde5;
+  background: #8ce1eb;
 }
 
 .option.selected {
